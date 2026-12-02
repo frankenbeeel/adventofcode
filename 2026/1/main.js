@@ -24,11 +24,11 @@ function main() {
 
   let [first, second, third] = dataArray.slice(0, 3)
   let res1 = first.number * second.number * third.number
-  console.log('Result 1: ', res1)
+  console.log('Part 1: ', res1)
 
   let [thirdLast, secondLast, last] = dataArray.slice(dataArray.length - 3)
   let res2 = thirdLast.number * secondLast.number * last.number
-  console.log('Result 2:', res2)
+  console.log('Part 2:', res2)
 }
 
 main()
